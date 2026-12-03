@@ -6,6 +6,16 @@ This project forecasts US new orders for computer and electronic products three 
 - `INDPRO`: industrial production
 - `PCU33443344`: semiconductor and electronic component producer prices
 
+## Dashboard preview
+
+The charts below use simulated demo data and illustrate the outputs. Run the project with FRED downloads before making claims about real demand or forecast accuracy.
+
+![Monthly demand forecast chart](images/demand_forecast.svg)
+
+![Model and naive baseline backtest chart](images/backtest.svg)
+
+![Demand scenario chart](images/scenarios.svg)
+
 ## Run the project now
 
 The Python version uses only the Python standard library. To see the full pipeline without internet access, run:
