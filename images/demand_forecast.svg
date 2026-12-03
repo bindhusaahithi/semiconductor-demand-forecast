@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="80" y="40" font-family="Arial" font-size="23" font-weight="700" fill="#14243a">Monthly demand and 3-month forecast</text>
+<line x1="80" y1="76.0" x2="970" y2="76.0" stroke="#e8edf3"/>
+<text x="70" y="81.0" text-anchor="end" font-family="Arial" font-size="12" fill="#617187">17,526</text>
+<line x1="80" y1="169.0" x2="970" y2="169.0" stroke="#e8edf3"/>
+<text x="70" y="174.0" text-anchor="end" font-family="Arial" font-size="12" fill="#617187">16,662</text>
+<line x1="80" y1="262.0" x2="970" y2="262.0" stroke="#e8edf3"/>
+<text x="70" y="267.0" text-anchor="end" font-family="Arial" font-size="12" fill="#617187">15,798</text>
+<line x1="80" y1="355.0" x2="970" y2="355.0" stroke="#e8edf3"/>
+<text x="70" y="360.0" text-anchor="end" font-family="Arial" font-size="12" fill="#617187">14,934</text>
+<line x1="80" y1="448.0" x2="970" y2="448.0" stroke="#e8edf3"/>
+<text x="70" y="453.0" text-anchor="end" font-family="Arial" font-size="12" fill="#617187">14,069</text>
+<path d="M80.0,422.3 L95.1,420.9 L110.2,419.8 L125.3,418.8 L140.3,418.1 L155.4,417.4 L170.5,416.7 L185.6,416.0 L200.7,415.2 L215.8,414.1 L230.8,412.8 L245.9,411.1 L261.0,409.0 L276.1,406.4 L291.2,403.3 L306.3,399.6 L321.4,395.3 L336.4,390.4 L351.5,384.8 L366.6,378.5 L381.7,371.6 L396.8,363.9 L411.9,355.7 L426.9,346.8 L442.0,337.4 L457.1,327.4 L472.2,316.9 L487.3,306.1 L502.4,294.8 L517.5,283.4 L532.5,271.7 L547.6,259.9 L562.7,248.1 L577.8,236.4 L592.9,224.8 L608.0,213.5 L623.1,202.5 L638.1,191.8 L653.2,181.6 L668.3,172.0 L683.4,162.9 L698.5,154.4 L713.6,146.6 L728.6,139.5 L743.7,133.1 L758.8,127.4 L773.9,122.4 L789.0,118.1 L804.1,114.5 L819.2,111.5 L834.2,109.1 L849.3,107.2 L864.4,105.8 L879.5,104.9 L894.6,104.2 L909.7,103.8 L924.7,103.6 L939.8,103.4 L954.9,103.2 L970.0,103.0" fill="none" stroke="#1769aa" stroke-width="3" stroke-linejoin="round"/>
+<path d="M80.0,103.0 L95.1,101.9 L110.2,101.9 L125.3,101.7" fill="none" stroke="#e07a28" stroke-width="3" stroke-linejoin="round"/>
+<line x1="80" y1="486" x2="104" y2="486" stroke="#1769aa" stroke-width="4"/>
+<text x="112" y="491" font-family="Arial" font-size="13" fill="#26384d">Historical demand</text>
+<line x1="270" y1="486" x2="294" y2="486" stroke="#e07a28" stroke-width="4"/>
+<text x="302" y="491" font-family="Arial" font-size="13" fill="#26384d">Forecast</text>
+<text x="80" y="512" font-family="Arial" font-size="12" fill="#69798c">SIMULATED DEMO DATA</text>
+</svg>
